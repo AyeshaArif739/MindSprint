@@ -1,0 +1,735 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+ body{
+            background-image: url(../Assets/students.jpg);
+            background-size: 1400px 630px;
+            background-repeat: no-repeat;
+ }
+nav{
+    /* border: 1px solid red; */
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: midnightblue;
+   height: 65px;
+}
+
+nav img{
+    width: 45px;
+    height: 45px;
+    /* border: 1px solid red; */
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    list-style: none;
+    /* border: 1px solid red; */
+    padding-left: 55px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    /* border: 1px solid red; */
+    color: white;
+}
+
+nav ul li a:hover{
+    color:burlywood;
+    text-decoration: underline;
+}
+
+nav h2{
+    /* border: 1px solid red; */
+    padding-left: 5px;
+    color: white;
+    font-weight: bolder;
+}
+
+nav input{
+    /* border: 1px solid red; */
+    padding: 10px 25px;
+    background-color: yellow ;
+}
+
+#highlight a{
+    color: yellow;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#head{
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    margin-top: 140px;
+}
+
+#para{
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+button{
+    width: 150px;
+    height: 40px;
+    border: none;
+    background-color: midnightblue;
+    color: white;
+    margin-top: 60px;
+}
+
+.cards{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards div{
+    width: 350px;
+    height: 150px;
+    background-color:midnightblue;
+    margin-top: 50px;
+    position: relative;
+   
+}
+
+.cards div p{
+    margin-top: 20px;
+    color: white;
+    margin-left: 40px;
+} 
+
+.cards div img{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    top: 45px;
+    left: 280px;
+}
+
+.cards div h2{
+    color: white;
+    margin-top: 40px;
+    margin-left: 40px;    
+}
+
+#main{
+    color: midnightblue;
+    font-size: 40px;
+    margin-top: 70px;
+}
+
+#discription{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.boxes{
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxes div{
+    width: 300px;
+    height: 300px;
+    background-color:whitesmoke;
+    margin-top: 50px;
+    position: relative;
+    border: 2px solid midnightblue;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.boxes div img{
+    width: 60px;
+    height: 60px;
+    /* margin-left: 100px; */
+}
+
+.boxes div h3{
+    margin-top: 20px;
+}
+
+.boxes div p{
+    margin-top: 30px;
+}
+
+#img-1{
+    width: 30px;
+    height: 30px;
+    margin-top: 40px;
+    margin-left: 20px;
+}
+
+#img-2{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+#img-3{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+#img-4{
+    width: 30px;
+    height: 30px;
+    margin-left: 20px;
+}
+
+.footer{
+     width: 100%;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+
+.footer div{
+    width: 100%;
+    height: 200px;
+    background-color: midnightblue;
+    margin-top: 30px;
+}
+
+.footer{
+    color: white;
+    text-align: center;
+}
+
+.footer p{
+    margin-top: 20px;
+}
+
+.footer h1{
+    margin-top: 20px;
+}
+
+/* Media Queries for Responsive Design */
+
+/* Large Desktop Screens */
+@media only screen and (min-width: 1441px) {
+    .cards {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+    
+    .boxes {
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
+
+/* Desktop Screens */
+@media only screen and (min-width: 1025px) and (max-width: 1440px) {
+    nav ul {
+        gap: 40px;
+    }
+    
+    .cards {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    
+    .boxes {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+}
+
+/* Tablet Screens */
+@media only screen and (min-width: 769px) and (max-width: 1024px) {
+    nav ul {
+        gap: 30px;
+        padding-left: 30px;
+    }
+
+    #head {
+        font-size: 32px;
+        margin-top: 120px;
+    }
+
+    .cards {
+        gap: 15px;
+        padding: 0 30px;
+    }
+
+    .cards div {
+        width: 300px;
+    }
+
+    .boxes {
+        gap: 15px;
+        padding: 0 30px;
+    }
+
+    .boxes div {
+        width: 280px;
+    }
+}
+
+/* Mobile Large (iPhone 6/7/8 Plus, etc.) */
+@media only screen and (min-width: 426px) and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 15px;
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    #head {
+        font-size: 28px;
+        margin-top: 80px;
+    }
+
+    #para {
+        font-size: 16px;
+        padding: 0 20px;
+    }
+
+    button {
+        width: 130px;
+        margin-top: 40px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        padding: 0 20px;
+    }
+
+    .cards div {
+        width: 100%;
+        max-width: 400px;
+        margin: 15px auto;
+    }
+
+    #main {
+        font-size: 32px;
+        padding: 0 20px;
+    }
+
+    #discription {
+        padding: 0 20px;
+    }
+
+    .boxes {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        padding: 0 20px;
+    }
+
+    .boxes div {
+        width: 100%;
+        max-width: 350px;
+        margin: 15px auto;
+    }
+
+    .footer div {
+        padding: 20px;
+        height: auto;
+    }
+}
+
+/* Mobile Medium (iPhone 6/7/8, Galaxy S5, etc.) */
+@media only screen and (min-width: 376px) and (max-width: 425px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    nav h2 {
+        font-size: 18px;
+    }
+
+    nav input {
+        padding: 8px 15px;
+        font-size: 13px;
+    }
+
+    #head {
+        font-size: 24px;
+        margin-top: 70px;
+    }
+
+    #para {
+        font-size: 14px;
+        padding: 0 15px;
+    }
+
+    button {
+        width: 120px;
+        height: 38px;
+        margin-top: 40px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        padding: 0 15px;
+    }
+
+    .cards div {
+        width: 100%;
+        max-width: 350px;
+        margin: 12px auto;
+    }
+
+    .cards div img {
+        left: 260px;
+    }
+
+    #main {
+        font-size: 28px;
+        padding: 0 15px;
+    }
+
+    #discription {
+        font-size: 14px;
+        padding: 0 15px;
+    }
+
+    .boxes {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 40px;
+        padding: 0 15px;
+    }
+
+    .boxes div {
+        width: 100%;
+        max-width: 320px;
+        margin: 12px auto;
+        height: 320px;
+    }
+
+    .footer div {
+        padding: 15px;
+        height: auto;
+    }
+
+    .footer h1 {
+        font-size: 20px;
+    }
+
+    .footer p {
+        font-size: 13px;
+    }
+}
+
+/* Mobile Small (iPhone SE, Galaxy S5, etc.) */
+@media only screen and (min-width: 321px) and (max-width: 375px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    nav h2 {
+        font-size: 16px;
+    }
+
+    nav img {
+        width: 35px;
+        height: 35px;
+    }
+
+    nav input {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    #head {
+        font-size: 22px;
+        margin-top: 60px;
+    }
+
+    #para {
+        font-size: 13px;
+        padding: 0 12px;
+    }
+
+    button {
+        width: 110px;
+        height: 36px;
+        font-size: 13px;
+        margin-top: 35px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 35px;
+        padding: 0 12px;
+    }
+
+    .cards div {
+        width: 100%;
+        max-width: 320px;
+        margin: 10px auto;
+        height: 140px;
+    }
+
+    .cards div h2 {
+        font-size: 16px;
+        margin-top: 30px;
+    }
+
+    .cards div p {
+        font-size: 12px;
+        margin-top: 15px;
+    }
+
+    .cards div img {
+        width: 32px;
+        height: 32px;
+        top: 35px;
+        left: 240px;
+    }
+
+    #main {
+        font-size: 26px;
+        padding: 0 12px;
+    }
+
+    #discription {
+        font-size: 13px;
+        padding: 0 12px;
+    }
+
+    .boxes {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 35px;
+        padding: 0 12px;
+    }
+
+    .boxes div {
+        width: 100%;
+        max-width: 300px;
+        margin: 10px auto;
+        height: 300px;
+        padding: 12px;
+    }
+
+    .boxes div h3 {
+        font-size: 15px;
+    }
+
+    .boxes div p {
+        font-size: 12px;
+        margin-top: 15px;
+    }
+
+    #img-1, #img-2, #img-3, #img-4 {
+        width: 24px;
+        height: 24px;
+        margin-left: 8px;
+    }
+
+    .footer div {
+        padding: 12px;
+        height: auto;
+    }
+
+    .footer h1 {
+        font-size: 18px;
+    }
+
+    .footer p {
+        font-size: 11px;
+    }
+}
+
+/* Mobile Extra Small (Galaxy Fold, iPhone 5/SE) */
+@media only screen and (max-width: 320px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 8px;
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 8px;
+        width: 100%;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    nav h2 {
+        font-size: 14px;
+    }
+
+    nav img {
+        width: 30px;
+        height: 30px;
+    }
+
+    nav input {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    #head {
+        font-size: 20px;
+        margin-top: 50px;
+    }
+
+    #para {
+        font-size: 12px;
+        padding: 0 10px;
+    }
+
+    button {
+        width: 100px;
+        height: 34px;
+        font-size: 12px;
+        margin-top: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        padding: 0 10px;
+    }
+
+    .cards div {
+        width: 100%;
+        max-width: 280px;
+        margin: 8px auto;
+        height: 120px;
+    }
+
+    .cards div h2 {
+        font-size: 14px;
+        margin-top: 25px;
+        margin-left: 20px;
+    }
+
+    .cards div p {
+        font-size: 11px;
+        margin-top: 10px;
+        margin-left: 20px;
+    }
+
+    .cards div img {
+        width: 28px;
+        height: 28px;
+        top: 30px;
+        left: 200px;
+    }
+
+    #main {
+        font-size: 22px;
+        padding: 0 10px;
+    }
+
+    #discription {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+    .boxes {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        padding: 0 10px;
+    }
+
+    .boxes div {
+        width: 100%;
+        max-width: 280px;
+        margin: 8px auto;
+        height: 280px;
+        padding: 10px;
+    }
+
+    .boxes div h3 {
+        font-size: 13px;
+    }
+
+    .boxes div p {
+        font-size: 10px;
+        margin-top: 12px;
+    }
+
+    #img-1, #img-2, #img-3, #img-4 {
+        width: 20px;
+        height: 20px;
+        margin-left: 5px;
+    }
+
+    .footer div {
+        padding: 10px;
+        height: auto;
+    }
+
+    .footer h1 {
+        font-size: 16px;
+    }
+
+    .footer p {
+        font-size: 9px;
+    }
+}
